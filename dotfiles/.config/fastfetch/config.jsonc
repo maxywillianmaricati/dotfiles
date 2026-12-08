@@ -2,11 +2,11 @@
 {
     "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
     "logo": {
-        "source": "~/.config/ml4w/assets/ml4w.png", // Path to your logo file
+        "source": "arch_small",
         "type": "auto",                    // 'auto' detects the best protocol for your terminal
         "width": 12,                       // Adjust width (in characters)
         "padding": {
-            "top": 1,
+            "top": 2,
             "right": 4,
             "left": 3
         }
@@ -25,11 +25,6 @@
             "format": "{user-name}"
         },
         {
-            "key": "│ {#34}󰇅 hname   {#keys}│",
-            "type": "title",
-            "format": "{host-name}"
-        },
-        {
             "condition": {                                    // Conditional module: only show on non-macOS
                 "!system": "macOS"
             },
@@ -38,7 +33,7 @@
             "key": "│{#34} {icon} os age {#keys} │",
             // "keyColor": "magenta",
             "folders": "/",                                   // Check root filesystem
-            "format": "{create-time:10} [{days} days ({years} years)]"        // Show creation time and age in days
+            "format": "{days} days"        // Show creation time and age in days
         },        
         {
             "key": "│ {#34}󰅐 uptime  {#keys}│",
@@ -46,15 +41,18 @@
         },
         {
             "key": "│ {#34}{icon} distro  {#keys}│",
-            "type": "os"
+            "type": "os",
+            "format": "arch btw"
         },
         {
             "key": "│ {#34} kernel  {#keys}│",
-            "type": "kernel"
+            "type": "kernel",
+            "format": "linux"
         },
         {
             "key": "│ {#34} wm      {#keys}│",
-            "type": "wm"
+            "type": "wm",
+            "format": "hypr"
         },
         {
             "key": "│ {#34}󰇄 desktop {#keys}│",
@@ -62,25 +60,8 @@
         },
         {
             "key": "│ {#34} term    {#keys}│",
-            "type": "terminal"
-        },
-        {
-            "key": "│ {#34} shell   {#keys}│",
-            "type": "shell"
-        },
-        {
-            "key": "│ {#34}󰍛 cpu     {#keys}│",
-            "type": "cpu",
-            "showPeCoreCount": true
-        },
-        {
-            "key": "│ {#34}󰉉 disk    {#keys}│",
-            "type": "disk",
-            "folders": "/"
-        },
-        {
-            "key": "│ {#34} memory  {#keys}│",
-            "type": "memory"
+            "type": "terminal",
+            "format": "kitty"
         },
         {
             "key": "├───────────┤",
