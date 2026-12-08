@@ -3,7 +3,7 @@
 [ML4W Dotfiles](https://github.com/mylinuxforwork/dotfiles)
 usando archlinux + hyprland, este fork reune algumas customizações, atalhos e preferências pra deixar o ambiente do meu jeito e gosto.
 
-## personalizações:
+## personalizações
 
 ### Hyprland
 - teclado em ptbr
